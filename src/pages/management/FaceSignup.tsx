@@ -133,7 +133,7 @@ export default function FaceSignup() {
       </div>
 
       <div className="mt-2">
-        <Notice>Face sign-ups are kept on this device, separately from the demo data, so Reset demo data does not remove them. Use Remove to delete one.</Notice>
+        <Notice>Face sign-ups are kept on this device, separately from the demo data, so the reset button does not remove them. Use Remove to delete one.</Notice>
       </div>
 
       {signUp && (

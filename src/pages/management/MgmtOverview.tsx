@@ -57,7 +57,7 @@ export default function MgmtOverview() {
 
   return (
     <>
-      <p className="mg-print-note">Smart Classroom overview, Wednesday 21 October 2026. Demo environment, sample data.</p>
+      <p className="mg-print-note">Smart Classroom overview, Wednesday 21 October 2026. Preview environment.</p>
       <PageHead
         title="Good morning, Dr. Lakshmi"
         sub={`Wednesday, 21 October 2026 · Week 7. ${attention ? `${attention} item${attention > 1 ? 's' : ''} need${attention > 1 ? '' : 's'} your attention.` : 'Nothing needs your attention right now.'}`}

@@ -27,6 +27,7 @@ import {
   FlaskConical,
   CalendarCheck,
   ScanFace,
+  RotateCcw,
 } from 'lucide-react'
 import { liveSessionId, notificationsByRole, personas } from '../data/mock'
 import type { Role } from '../data/types'
@@ -307,8 +308,8 @@ export function Shell({ role }: { role: Role }) {
           </nav>
         ))}
         <div className="sidebar-foot">
-          <button className="reset-link" onClick={reset}>
-            Reset demo data
+          <button className="reset-icon" onClick={reset} aria-label="Reset data" title="Reset data">
+            <RotateCcw size={15} />
           </button>
         </div>
       </aside>
@@ -347,7 +348,7 @@ export function Shell({ role }: { role: Role }) {
           <Outlet />
         </main>
         <footer className="app-footer">
-          <span>Demo environment · sample data for demonstration, not live usage.</span>
+          <span className="env-tag">Preview environment</span>
         </footer>
       </div>
     </div>

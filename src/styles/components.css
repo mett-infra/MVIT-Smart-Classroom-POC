@@ -1979,3 +1979,30 @@ table.table {
   color: #fff;
   text-decoration: underline;
 }
+
+/* Reset button: a small round icon at the bottom of the sidebar */
+.sidebar-foot .reset-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: transparent;
+  color: #9aa7c4;
+  cursor: pointer;
+}
+.sidebar-foot .reset-icon:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Footer: one quiet "Preview environment" tag, right-aligned */
+.app-footer {
+  justify-content: flex-end;
+}
+.app-footer .env-tag {
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  color: var(--faint);
+}

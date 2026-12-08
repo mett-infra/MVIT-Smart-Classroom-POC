@@ -26,7 +26,7 @@ export default function LiveAssignments() {
     return (
       <Panel>
         <Empty icon={<FlaskConical size={28} />} title="This live assignment isn’t on this device">
-          It may have been cleared with Reset demo data. <Link to="/lecturer/live-assignments">See all live assignments</Link>
+          It may have been cleared with the reset button. <Link to="/lecturer/live-assignments">See all live assignments</Link>
         </Empty>
       </Panel>
     )
