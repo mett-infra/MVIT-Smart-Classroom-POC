@@ -56,7 +56,7 @@ export default function FaceSignup() {
           title="Face database"
           sub={
             <>
-              Demo participant for this proof of concept
+              Demo participant
               <span className="face-note">This option is only for demo purposes. In production, the workflow would be configured based on feedback and information shared by the college’s point of contact.</span>
             </>
           }

@@ -1964,3 +1964,18 @@ table.table {
   filter: blur(3.5px);
   user-select: none;
 }
+
+/* Small reset link at the bottom of the sidebar */
+.sidebar-foot .reset-link {
+  background: none;
+  border: 0;
+  padding: 4px 2px;
+  font: inherit;
+  font-size: 12px;
+  color: #9aa7c4;
+  cursor: pointer;
+}
+.sidebar-foot .reset-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}

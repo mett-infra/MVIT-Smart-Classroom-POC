@@ -10,7 +10,7 @@ export default function NotFound() {
       <div className="empty">
         <Compass size={32} />
         <strong>This page isn’t part of the demo yet</strong>
-        <p>The address {loc.pathname} doesn’t match a screen in this proof of concept.</p>
+        <p>The address {loc.pathname} doesn’t match a screen in this demo.</p>
         <Link to={home} className="btn mt-2">
           Go to home
         </Link>

@@ -170,7 +170,7 @@ export default function Landing() {
       </section>
 
       <section className="landing-modules">
-        <h2>What the proof of concept covers</h2>
+        <h2>What the platform covers</h2>
         <div className="module-grid">
           {modules.map((m) => (
             <div className="module" key={m.title}>

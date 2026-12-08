@@ -307,12 +307,9 @@ export function Shell({ role }: { role: Role }) {
           </nav>
         ))}
         <div className="sidebar-foot">
-          <div className="poc-note">
-            <strong>Proof of concept</strong>
-            Sample data only. Not connected to college systems.
-            <br />
-            <button onClick={reset}>Reset demo data</button>
-          </div>
+          <button className="reset-link" onClick={reset}>
+            Reset demo data
+          </button>
         </div>
       </aside>
       {open && <div className="scrim" onClick={() => setOpen(false)} />}
@@ -350,8 +347,7 @@ export function Shell({ role }: { role: Role }) {
           <Outlet />
         </main>
         <footer className="app-footer">
-          <span>Smart Classroom demo edition by METGABB, shown with the institute’s permission.</span>
-          <span>Sample data for demonstration. Names, figures and activity are not live usage.</span>
+          <span>Demo environment · sample data for demonstration, not live usage.</span>
         </footer>
       </div>
     </div>
